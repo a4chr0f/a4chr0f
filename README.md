@@ -29,7 +29,7 @@ def obtener_certificaciones():
         "eJPT": 1,      # Junior Penetration Tester
         "DAW": 1,       # Desarrollo de Aplicaciones Web
         "eCPPTv3": 1,    # Certified Professional Penetration Tester
-        "CRTP": 1,       # Certified Red Team Professionalb
+        "CRTP": 1,       # Certified Red Team Professional
         "CRTO": 1       # Certified Red Team Ops 
     }
 
